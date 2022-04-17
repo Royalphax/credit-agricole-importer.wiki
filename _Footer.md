@@ -1,0 +1,2 @@
+* If you find any bugs or issues, just create a new [bug report](https://github.com/Royalphax/credit-agricole-importer/issues/new?assignees=Royalphax&labels=bug&template=bug_report.md&title=) on github and it'll be fixed as soon as possible. 
+* Have any suggestions? Leave them in a new [feature request](https://github.com/Royalphax/credit-agricole-importer/issues/new?assignees=Royalphax&labels=enhancement&template=feature_request.md&title=).
