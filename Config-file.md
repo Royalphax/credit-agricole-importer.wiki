@@ -1,9 +1,9 @@
 ## Global Settings section
 | Name         | Value Type | Description |
-|--------------|:-----:|------------|
+|-------------|:-----:|------------|
 | `import-account-id-list` | Integer list | List of your account numbers for which you want to import transactions |
-| `get-transactions-period-days` | Integer |          From how many days until now the script will search for transactions |
-| `max-transactions-per-get` | Integer |          Maximum transactions each type the script is run |
+| `get-transactions-period-days` | Integer | From how many days until now the script will search for transactions |
+| `max-transactions-per-get` | Integer | Maximum transactions to get each time the script is run |
 ## Credit Agricole section
 | Name         | Value Type | Description |
 |--------------|:-----:|------------|
@@ -27,8 +27,8 @@ For example :
 
 | Section         | Example | Description |
 |--------------|-------|------------|
-| Auto rename transactions | ```[AutoRenameTransaction]``` <br> ```Transfer for Mathéo = WEB MATHO VIREMENT``` |        Sometimes the Credit Agricole transaction's name aren't very clear. Here, everytime you make a transfer to Mathéo (as "é" is a special character), Credit Agricole will write MATHO. So, we make that if the transaction name is "WEB MATHO VIREMENT", it will be renamed into "Transfer for Mathéo". |
-| Auto assign budgets | ```[AutoAssignBudget]``` <br> ```food = BAKERY``` <br> ```crypto = *BINANCE*``` |        Will add the transaction to your food budget if the name of the transaction is BAKERY <br>Will add the transaction to your crypto budget if the transaction contains BINANCE. |
-| Auto assign categories | ```[AutoAssignCategory]``` <br> ```fun = *LEGO*,*DISNEY*``` |        Will add every transactions with "LEGO" or "DISNEY" in the name to the category : Fun |
-| Auto assign accounts | ```[AutoAssignAccount]``` <br> ```crypto_exchange = *BINANCE*``` <br> ```super_market = *BAKERY*``` |        Will set expense or revenue account to "Crypto exchange" if transaction's name contains BINANCE. <br>Will set expense or revenue account (depending if the amount is > or < to 0) to "Super market" if transaction's name contains BAKERY. |
-| Auto assign tags | ```[AutoAssignTags]``` <br> ```tech = APPLE*``` |        Will add the tag "Tech" to transactions with a name starting with "APPLE" |
+| Auto rename transactions | ```[AutoRenameTransaction]``` <br> ```Transfer for Mathéo = WEB MATHO VIREMENT``` | Sometimes the Credit Agricole transaction's name aren't very clear. Here, everytime you make a transfer to Mathéo (as "é" is a special character), Credit Agricole will write MATHO. So, we make that if the transaction name is "WEB MATHO VIREMENT", it will be renamed into "Transfer for Mathéo". |
+| Auto assign budgets | ```[AutoAssignBudget]``` <br> ```food = BAKERY``` <br> ```crypto = *BINANCE*``` | Will add the transaction to your food budget if the name of the transaction is BAKERY <br>Will add the transaction to your crypto budget if the transaction contains BINANCE. |
+| Auto assign categories | ```[AutoAssignCategory]``` <br> ```fun = *LEGO*,*DISNEY*``` | Will add every transactions with "LEGO" or "DISNEY" in the name to the category : Fun |
+| Auto assign accounts | ```[AutoAssignAccount]``` <br> ```crypto_exchange = *BINANCE*``` <br> ```super_market = *BAKERY*``` | Will set expense or revenue account to "Crypto exchange" if transaction's name contains BINANCE. <br>Will set expense or revenue account (depending if the amount is > or < to 0) to "Super market" if transaction's name contains BAKERY. |
+| Auto assign tags | ```[AutoAssignTags]``` <br> ```tech = APPLE*``` | Will add the tag "Tech" to transactions with a name starting with "APPLE" |
