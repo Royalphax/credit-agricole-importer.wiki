@@ -32,3 +32,4 @@ For example :
 | Auto assign categories | ```[AutoAssignCategory]``` <br> ```fun = *LEGO*,*DISNEY*``` | Will add every transactions with "LEGO" or "DISNEY" in the name to the category : Fun |
 | Auto assign accounts | ```[AutoAssignAccount]``` <br> ```crypto_exchange = *BINANCE*``` <br> ```super_market = *BAKERY*``` | Will set expense or revenue account to "Crypto exchange" if transaction's name contains BINANCE. <br>Will set expense or revenue account (depending if the amount is > or < to 0) to "Super market" if transaction's name contains BAKERY. |
 | Auto assign tags | ```[AutoAssignTags]``` <br> ```tech = APPLE*``` | Will add the tag "Tech" to transactions with a name starting with "APPLE" |
+**TIP:** "_" will be replaced by " " in keys
