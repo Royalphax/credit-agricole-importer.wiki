@@ -1,4 +1,4 @@
-Since there are no rules on how to name regional identifiers, I had to list them. It was a bit painful so you can thank me [here☕](https://www.paypal.com/donate/?hosted_button_id=JK6FX89RB8K5Y) 😄. 
+Since there are no rules on how to name regional identifiers, I had to list them. It was a bit painful so you can thank me [here☕](https://www.paypal.com/donate/?hosted_button_id=JK6FX89RB8K5Y). 
 French region's name | ID
 :---|:---:
 Alpes Provence | alpesprovence
