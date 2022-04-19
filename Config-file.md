@@ -7,7 +7,7 @@
 ## Credit Agricole section
 | Name         | Value Type | Description |
 |--------------|:-----:|------------|
-| `bank-region` | Integer | Your bank region, official list can be found here (todo here: list all regions in a wiki page) |
+| `bank-region` | Integer | Your bank region ID, official list can be found [here](https://github.com/Royalphax/credit-agricole-importer/wiki/CA-Region-ID-List)|
 | `bank-account-id` | Integer (11) | Your bank account number credential to login |
 | `max-transactions-per-get` | Integer (6) | Your bank password |
 ## FireflyIII section
