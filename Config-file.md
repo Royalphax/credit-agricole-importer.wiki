@@ -9,7 +9,7 @@
 |--------------|:-----:|------------|
 | `bank-region` | Integer | Your bank region ID, official list can be found [here](https://github.com/Royalphax/credit-agricole-importer/wiki/CA-Region-ID-List)|
 | `bank-account-id` | Integer (11) | Your bank account number credential to login |
-| `max-transactions-per-get` | Integer (6) | Your bank password |
+| `bank-password` | Integer (6) | Your bank password |
 ## FireflyIII section
 | Name | Value Type | Description |
 |--------------|:-----:|------------|
