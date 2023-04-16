@@ -3,8 +3,8 @@
 |-|:-:|-|
 | `import-account-id-list` | Integer list | List of your account numbers for which you want to import transactions |
 | `get-transactions-period-days` | Integer | From how many days until now the script will search for transactions |
-| `max-transactions-per-get` | Integer | Maximum transactions to get each time the script is run |
-| `auto-detect-transfers` | Boolean | If auto detection for transfers between listed accounts below should be activated |
+| `max-transactions-per-get` | Integer | Maximum transactions to get each time the script is run. ⚠️ Can't be over 90 due to recent Credit Agricole API limitations ([link](https://github.com/dmachard/python-creditagricole-particuliers/issues/10)) |
+| `auto-detect-transfers` | Boolean | If auto detection for transfers between listed accounts belo[w should be activated |
 | `transfer-source-transaction-name` | String | Generic name for outgoing transfers. Usually it's `WEB LASTNAME FIRSTNAME` |
 | `transfer-destination-transaction-name` | String | Generic name for incoming transfers. Usually it's `DE LASTNAME FIRSTNAME` |
 ## Credit Agricole section
