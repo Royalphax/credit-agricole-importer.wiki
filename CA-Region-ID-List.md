@@ -1,5 +1,5 @@
 French region's name | ID | Department
-:---|:---:|:---
+:---|:---:|:---:
 Alpes Provence | alpesprovence | 13, 5, 84
 Alsace Vosges | alsace-vosges | 68
 Anjou Maine | anjou-maine | 49, 53, 61, 72
