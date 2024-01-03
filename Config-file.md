@@ -2,7 +2,7 @@
 | Name | Value Type | Description |
 |-|:-:|-|
 | `save-logs` | Boolean | If you want to save logs in `/logs/` folder |
-| `max-log-files` | Boolean | If set above 0, it will retain the specified number of the most recent logs |
+| `max-log-files` | Integer | If set above 0, it will retain the specified number of the most recent logs |
 | `debug` | Boolean | If you want debug messages in console and logs |
 | `auto-detect-transfers` | Boolean | If auto detection for transfers between listed accounts should be enabled |
 ## Credit Agricole section
@@ -19,7 +19,7 @@
 |--------------|:-----:|------------|
 | `accounts-name-format` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | String | FireflyIII accounts name format (with `#bank-account-name#` which will be replaced by your Credit Agricole account's name). Only useful if there's no FireflyIII account with the same account number as your Credit Agricole account, so the script needs to create it before importing transactions. |
 | `hostname` | String | Hostname of your FireflyIII instance  |
-| `personal-token` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | String (980) | Your FireflyIII personal token |
+| `personal-token` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | String | Your FireflyIII personal token |
 ## Auto Assignment sections
 For each auto assignment section, the typo is the same : 
 `key = value1,value2,value3,...`, the **key** will be selected if the transaction's title is **value1** or **value2** or **value3**. 
