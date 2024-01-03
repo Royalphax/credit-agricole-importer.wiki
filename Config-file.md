@@ -1,18 +1,19 @@
 ## Global Settings section
 | Name | Value Type | Description |
 |-|:-:|-|
-| `import-account-id-list` | Integer list | List of your account numbers for which you want to import transactions |
-| `get-transactions-period-days` | Integer | From how many days until now the script will search for transactions |
-| `max-transactions-per-get` | Integer | Maximum transactions to get each time the script is run. ⚠️ Can't be over 90 due to recent Credit Agricole API limitations ([link](https://github.com/dmachard/python-creditagricole-particuliers/issues/10)) |
-| `auto-detect-transfers` | Boolean | If auto detection for transfers between listed accounts belo[w should be activated |
-| `transfer-source-transaction-name` | String | Generic name for outgoing transfers. Usually it's `WEB LASTNAME FIRSTNAME` |
-| `transfer-destination-transaction-name` | String | Generic name for incoming transfers. Usually it's `DE LASTNAME FIRSTNAME` |
+| `save-logs` | Boolean | If you want to save logs in `/logs/` folder |
+| `max-log-files` | Boolean | If set above 0, it will retain the specified number of the most recent logs |
+| `debug` | Boolean | If you want debug messages in console and logs |
+| `auto-detect-transfers` | Boolean | If auto detection for transfers between listed accounts should be enabled |
 ## Credit Agricole section
 | Name         | Value Type | Description |
 |--------------|:-----:|------------|
-| `bank-region` | Integer | Your bank region ID, official list can be found [here](https://github.com/Royalphax/credit-agricole-importer/wiki/CA-Region-ID-List)|
+| `bank-department` | Integer | Your bank region ID, official list can be found [here](https://github.com/Royalphax/credit-agricole-importer/wiki/CA-Region-ID-List)|
 | `bank-account-id` | Integer (11) | Your bank account number credential to login |
 | `bank-password` | Integer (6) | Your bank password |
+| `import-account-id-list` | Integer list | List of your account numbers for which you want to import transactions |
+| `get-transactions-period-days` | Integer | From how many days until now the script will search for transactions |
+| `max-transactions-per-get` | Integer | Maximum transactions to get each time the script is run. ⚠️ Can't be over 90 due to recent Credit Agricole API limitations ([link](https://github.com/dmachard/python-creditagricole-particuliers/issues/10)) |
 ## FireflyIII section
 | Name | Value Type | Description |
 |--------------|:-----:|------------|
